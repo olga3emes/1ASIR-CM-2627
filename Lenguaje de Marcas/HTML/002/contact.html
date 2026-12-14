@@ -24,14 +24,17 @@
    <div id="formulario">
     <h1>Contacto</h1>
     <form method="#" action="#">
-        <label for="nombre">Introduzca su nombre</label>
-        <br>
-        <input id="nombre" name="nombre" type="text" required placeholder="Nombre">
-        <br><br>
-        <label for="email">Introduzca su email</label>
+        <fieldset id="informacion-personal">
+            <legend for="informacion-personal">Información personal</legend>
+            <label for="nombre">Introduzca su nombre</label>
+            <br>
+            <input id="nombre" name="nombre" type="text" required placeholder="Nombre">
+            <br><br>
+            <label for="email">Introduzca su email</label>
         <br>
         <input id="email" autofocus autocomplete="email" name="email" type="email" required placeholder="Email">
         <br><br>
+        </fieldset>
         <label for="mensaje">Introduzca un mensaje</label>
         <br>
         <textarea readonly id="mensaje" name="mensaje" placeholder="Mensaje" rows="4" cols="50">Esto es un mensaje de ejemplo yu no se puede cambiar</textarea>
