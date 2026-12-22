@@ -28,7 +28,6 @@ CloudTrail: """"LOGS"""" -Auditoría - como si me creo un registro de auditoría
 
 EC2 Autoscaling: "Escalado automático - como si me creo un script que se ejecuta en la nube". Amazon EC2 Auto Scaling es un servicio que permite a los usuarios ajustar automáticamente la capacidad de sus instancias EC2 en función de la demanda, asegurando un rendimiento óptimo y costos eficientes.
 
-
 Para crear una Well-Architected Application, se deben tener en cuenta los siguientes pilares:
 
 - EC2 + EC2 Autoscaling: Para garantizar que la aplicación pueda escalar automáticamente según la demanda, utilizando instancias EC2 y el servicio de Auto Scaling.
@@ -52,3 +51,13 @@ Grupos de seguridad: "Firewall". Los grupos de seguridad son conjuntos de reglas
 Auri, Puri y Nuri:Algunos servicios podemos reservarlos según el descuento que queramos. Por ejemplo, si sabemos que vamos a necesitar un servidor durante 3 años, podemos reservarlo y nos saldrá más barato. Esto se aplica a servicios como EC2, RDS y Redshift.
 
 Auri > Puri > Nuri
+
+AWS Direct Connect: "VPN". AWS Direct Connect es un servicio que permite establecer una conexión de red dedicada entre la infraestructura local del usuario y la nube de AWS, proporcionando una conexión más rápida y segura en comparación con las conexiones a través de Internet.
+
+Elastic Beanstalk: "Despliegue de aplicaciones". AWS Elastic Beanstalk es un servicio que facilita el despliegue y la gestión de aplicaciones en la nube, permitiendo a los usuarios centrarse en el desarrollo sin preocuparse por la infraestructura subyacente.
+
+ECS: "Contenedores". Amazon Elastic Container Service (ECS) es un servicio de orquestación de contenedores que permite a los usuarios ejecutar y administrar aplicaciones en contenedores Docker en la nube de AWS.
+
+EFS: "Sistema de archivos". Amazon Elastic File System (EFS) es un servicio de almacenamiento de archivos escalable y elástico que permite a los usuarios crear sistemas de archivos compartidos accesibles desde múltiples instancias EC2.
+
+DynamoDB: "Base de datos NoSQL clave-valor". Amazon DynamoDB es un servicio de base de datos NoSQL totalmente administrado que proporciona un rendimiento rápido y predecible con escalabilidad automática.
